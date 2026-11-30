@@ -4,12 +4,12 @@ const cards = [
   {
     title: "Education",
     accent: "from-blue-300 to-blue-300",
-    highlight: "8.21 CGPA",
+    highlight: "8.26 CGPA",
     description:
       "Integrated B.Tech + M.Tech student at IIIT Gwalior with strong foundations in Artificial Intelligence, Mathematics, Machine Learning and Core Computer Science.",
     pills: [
       "IIIT Gwalior",
-      "8.21 CGPA",
+      "8.26 CGPA",
       "Machine Learning",
       "Probability",
       "Linear Algebra",
