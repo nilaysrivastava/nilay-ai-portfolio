@@ -226,8 +226,8 @@ const Hero = () => {
                 {" "}
                 real software
               </span>
-              . I build the systems agents act in and the checks that decide
-              whether they actually succeeded: from
+              . I build the environments that agents act in, and the checks
+              that decide whether they really succeeded: from
               <span className="font-semibold text-sky-200">
                 {" "}
                 RL environments and verifiers
