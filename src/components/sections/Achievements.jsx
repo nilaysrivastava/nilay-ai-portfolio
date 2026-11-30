@@ -4,12 +4,20 @@ import {
   FaMedal,
   FaCode,
   FaAward,
-  FaUsers,
   FaUsersCog,
   FaLaptopCode,
+  FaShieldAlt,
 } from "react-icons/fa";
 
 const achievements = [
+  {
+    icon: FaShieldAlt,
+    value: "1,000 / 1,000",
+    title: "LedgerGym Verifier Audit",
+    description:
+      "Designed a final-state RL verifier that rejected every one of 1,000 adversarial invalid states and accepted all 180 valid ones, including alternate solution strategies a scripted grader would wrongly fail.",
+  },
+
   {
     icon: FaTrophy,
     value: "2nd Runner-Up",
@@ -36,10 +44,10 @@ const achievements = [
 
   {
     icon: FaLaptopCode,
-    value: "600+",
-    title: "DSA Problems",
+    value: "Knight · 1868",
+    title: "LeetCode & DSA",
     description:
-      "Solved 600+ algorithmic problems across LeetCode and GeeksforGeeks with a focus on data structures, algorithms, and competitive programming.",
+      "LeetCode Knight (1868 rating) with 600+ problems solved across LeetCode and GeeksforGeeks, and a 98.83 percentile in JEE Mains among 1M+ candidates.",
   },
 
   {
@@ -50,23 +58,16 @@ const achievements = [
       "Led a 10-member engineering team to design and deploy event management platforms supporting registrations and engagement for 500+ participants.",
   },
 
-  {
-    icon: FaUsers,
-    value: "Logistics Head",
-    title: "Twaran'25",
-    description:
-      "Coordinated hospitality, scheduling, and logistics operations for 2,000+ visiting athletes during the Inter-IIIT Sports Fest.",
-  },
 ];
 
 const focusAreas = [
-  "AI Research",
-  "Open Source Contributor",
-  "Machine Learning",
-  "Software Engineering",
+  "RL Environments",
+  "Reward Verification",
+  "Agent Evaluation",
+  "Deep Learning",
+  "Open Source",
   "Hackathons",
   "Leadership",
-  "Data Structures & Algorithms",
   "...",
 ];
 
@@ -155,7 +156,7 @@ const Achievements = () => {
               lg:ml-auto
             "
           >
-            Open source, hackathons, programming, and leadership.
+            RL verification, open source, national hackathons and competitive programming.
           </p>
         </motion.div>
       </div>

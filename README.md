@@ -1,20 +1,19 @@
-# Nilay Srivastava — Portfolio
+# Nilay Srivastava — AI/ML Engineer · RL Environments & Agent Evaluation
 
-[View the portfolio](https://nilay-srivastava.vercel.app)
+[View the portfolio](https://nilay-srivastava-ai.vercel.app)
 
-The previous `new-p-jade.vercel.app` address redirects to this URL.
+A focused edition of my portfolio for reinforcement-learning environment and agent-evaluation work. My general portfolio lives at [nilay-srivastava.vercel.app](https://nilay-srivastava.vercel.app) ([source](https://github.com/nilaysrivastava/new-p)).
 
-A React and Vite portfolio featuring work in machine learning, computer vision and full-stack development.
+## Highlight: LedgerGym
 
-## Featured live projects
+[LedgerGym](https://github.com/nilaysrivastava/LedgerGym) is a Gymnasium-compatible RL environment and evaluation workbench for stateful tool agents.
 
-| Project | Live app | Highlights |
-| --- | --- | --- |
-| InstaKart | https://instakart-nilay.onrender.com | Situation-aware carts, Groq with a built-in fallback, Supabase accounts and inventory administration |
-| Expression Atlas | https://expression-atlas-nilay.onrender.com | Own scratch-trained residual CNN, FERPlus evaluation, portrait and webcam analysis |
-| Voib | https://voib-nilay.onrender.com | Original instrumentals, persistent player, official YouTube collection and Stripe test subscriptions |
+- Final-state reward: +1 only when all ten ledger invariants pass, −1 on failed finish or exhausted budget, −0.01 per tool call.
+- Verifier audit: 1,000/1,000 adversarial invalid states rejected, 180/180 valid states accepted; a totals-only grader would accept 540 of the invalid states.
+- Real-model pilot: GPT-OSS 20B and 120B via native tool calling under a protocol committed before inference; 158 tool calls replay exactly.
+- 50 tests, CI on Python 3.11 and 3.12, byte-identical regeneration of 4,200 scripted rollouts.
 
-Thumbnails are actual screenshots of the deployed applications. Project entries and live links are maintained in `src/components/sections/Projects.jsx`. Research projects without hosted apps link to project details rather than being presented as live demos.
+[Project site](https://nilaysrivastava.github.io/LedgerGym/) · [Agent trials](https://nilaysrivastava.github.io/LedgerGym/experiments/viewer/)
 
 ## Development
 
@@ -26,4 +25,4 @@ npm run dev
 npm run build
 ```
 
-The Vercel project is connected to this repository's `main` branch. The three Render-hosted demos may take about a minute to wake after inactivity.
+The contact form posts to the endpoint in `VITE_FORMSPREE_ENDPOINT`.

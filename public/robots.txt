@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nilay-srivastava.vercel.app/sitemap.xml
+Sitemap: https://nilay-srivastava-ai.vercel.app/sitemap.xml

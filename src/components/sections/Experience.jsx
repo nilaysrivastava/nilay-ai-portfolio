@@ -4,19 +4,19 @@ import { FaBriefcase } from "react-icons/fa";
 const experiences = [
   {
     company: "TVS Credit Services",
-    role: "SDE Summer Intern",
+    role: "SDE Intern · AI Team",
     duration: "May 2026 – July 2026",
     location: "Chennai, India",
 
     metrics: [
+      "+12% AUC-ROC",
       "25K+ Documents/Day",
       "40% Faster Pipelines",
-      "+12% AUC-ROC",
       "30% Less Manual Effort",
     ],
 
     description:
-      "Worked on intelligent financial automation systems involving document understanding, information extraction, credit risk assessment, LLM-assisted information extraction, and production ML workflows. The work combined software engineering, machine learning, NLP/OCR, and modern AI tooling in a large-scale financial environment.",
+      "Worked in the AI division on production ML for credit risk: NLP/OCR feature-extraction pipelines over 25,000+ daily financial documents, feature engineering and gradient-boosting / neural-network risk models (+12% AUC-ROC), and model deployment with A/B-tested evaluation. Also prototyped GenAI support agents with RAG, multi-step tool calls, a guard model and human-approval routing for sensitive actions.",
 
     technologies: [
       "Next.js",
@@ -142,8 +142,8 @@ const Experience = () => {
               lg:ml-auto
             "
           >
-            Internship experience across Software Engineering, GenAI, Machine
-            Learning, and Cloud-Based Systems.
+            Production machine learning, GenAI agents and model evaluation in
+            industry, built on solid cloud and software engineering.
           </p>
         </motion.div>
 

@@ -13,6 +13,7 @@ import ResumeModal from "./components/ui/ResumeModal";
 
 import Hero from "./components/sections/Hero";
 import ScrollStatement from "./components/sections/ScrollStatement";
+import RLGym from "./components/sections/RLGym";
 // import About from "./components/sections/About";
 import Experience from "./components/sections/Experience";
 import Projects from "./components/sections/Projects";
@@ -72,31 +73,37 @@ function App() {
               word="START"
             />
             <ScrollStatement />
-            <SectionTransition number="02" label="TECH STACK" word="STACK" />
+            <SectionTransition
+              number="02"
+              label="ENVIRONMENT · VERIFIER"
+              word="REWARD"
+            />
+            <RLGym />
+            <SectionTransition number="03" label="TECH STACK" word="STACK" />
             {/* <About /> */}
             <Skills />
             <SectionTransition
-              number="03"
+              number="04"
               label="FIELD EXPERIENCE"
               word="WORK"
             />
             <Experience />
             <SectionTransition
-              number="04"
+              number="05"
               label="PROJECT INDEX"
               word="BUILD"
             />
             <Projects />
             <SectionTransition
-              number="05"
+              number="06"
               label="OPEN SOURCE SIGNAL"
               word="SOURCE"
             />
             <OpenSource />
-            <SectionTransition number="06" label="MILESTONES" word="WINS" />
+            <SectionTransition number="07" label="MILESTONES" word="WINS" />
             <Achievements />
             <SectionTransition
-              number="07"
+              number="08"
               label="FINAL HANDSHAKE"
               word="CONNECT"
             />

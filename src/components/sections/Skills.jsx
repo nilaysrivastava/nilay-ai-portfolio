@@ -1,8 +1,29 @@
 import { motion } from "framer-motion";
 
-import { FaBrain, FaCode, FaCloud, FaDatabase } from "react-icons/fa";
+import { FaBrain, FaCode, FaCloud, FaDatabase, FaRobot } from "react-icons/fa";
 
 const skillCategories = [
+  {
+    title: "RL Environments & Agent Evaluation",
+    icon: FaRobot,
+
+    skills: [
+      "Reinforcement Learning",
+      "Gymnasium",
+      "Custom RL Environments",
+      "Reward Design & Shaping",
+      "Final-State Verifiers",
+      "Fault Injection",
+      "Tool-Calling Agents",
+      "Trajectory / Rollout Evaluation",
+      "Deterministic Replay",
+      "Reward-Hacking & Red-Team Tests",
+      "Model Evaluation Harnesses",
+      "LLM Evaluation",
+      "Automated Grading Pipelines",
+    ],
+  },
+
   {
     title: "AI & Machine Learning",
     icon: FaBrain,
@@ -11,16 +32,21 @@ const skillCategories = [
       "PyTorch",
       "Machine Learning",
       "Deep Learning",
-      "NLP",
       "Graph Neural Networks",
-      "Artificial Neural Networks",
+      "Contrastive Learning",
+      "NLP",
+      "Computer Vision",
+      "LLMs & RAG",
+      "LangChain / LangGraph",
+      "ONNX Runtime",
       "DGL",
       "OpenCV",
+      "Hugging Face",
       "Scikit-Learn",
       "Pandas",
       "NumPy",
-      "Hugging Face",
-      "Computer Vision",
+      "Probability & Statistics",
+      "Linear Algebra & Optimization",
     ],
   },
 
@@ -178,10 +204,10 @@ const Skills = () => {
               lg:ml-auto
             "
           >
-            Technologies and concepts I have worked with through internships,
-            projects, research, and open-source contributions. A mix of software
-            development, artificial intelligence, machine learning, cloud
-            infrastructure, and computer science fundamentals.
+            The toolkit behind my RL environments and ML systems: designing
+            environments and rewards, verifying agent behaviour, training and
+            evaluating deep-learning models, and shipping it all with tested,
+            reproducible engineering.
           </p>
         </motion.div>
 

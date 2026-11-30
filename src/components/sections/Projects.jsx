@@ -9,21 +9,47 @@ import foode from "../../assets/images/projects/foode.png";
 import fd from "../../assets/images/projects/fd.png";
 import ik from "../../assets/images/projects/instakart-live.jpg";
 import fa from "../../assets/images/projects/fa.png";
+import ledgergym from "../../assets/images/projects/ledgergym.jpg";
 
 const projects = [
   {
-    title: "InstaKart",
-    image: ik,
+    title: "LedgerGym",
+    image: ledgergym,
     accent: "from-blue-300 via-sky-200 to-stone-200",
-
-    metric: "Situation-to-cart planning",
+    metric: "RL environment · verifier",
     imageAlt:
-      "InstaKart comparing Fastest, Best Value and Most Complete carts for a shopping situation",
+      "LedgerGym landing page showing a ledger cube, a lost response and a verifier card confirming the effect",
     description:
-      "A situation-aware shopping platform that turns everyday needs into inventory-backed carts. Compare Fastest, Best Value and Most Complete options, then save a cart, place a prototype order and track it. Groq-assisted planning includes a built-in fallback; Supabase powers accounts, private shopping data and role-protected inventory administration.",
-    technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Groq"],
-    github: "https://github.com/nilaysrivastava/InstaKart",
-    demo: "https://instakart-nilay.onrender.com",
+      "A Gymnasium-compatible RL environment and evaluation workbench for stateful tool agents. Agents reconcile refunds under competing writes, lost acknowledgements, stale reads and delayed settlement on an ephemeral SQLite ledger. Reward comes from ten final-state checks, not the agent's claim: the verifier rejected 1,000/1,000 adversarial invalid states and accepted 180/180 valid ones, where a totals-only grader would have passed 540 bad states. Real GPT-OSS 20B/120B trials via native tool calling exposed a stale-amount over-refund that the API accepted; every trace replays exactly.",
+    technologies: [
+      "Gymnasium",
+      "Python",
+      "SQLite",
+      "Reward Design",
+      "Verifiers",
+      "Tool-Calling LLMs",
+    ],
+    github: "https://github.com/nilaysrivastava/LedgerGym",
+    demo: "https://nilaysrivastava.github.io/LedgerGym/",
+  },
+  {
+    title: "Expression Atlas",
+    image: er,
+    accent: "from-blue-300 via-blue-300 to-stone-200",
+    metric: "83.6% · FERPlus test",
+    imageAlt:
+      "Expression Atlas detecting a face and displaying all seven expression scores in its live experiment console",
+    description:
+      "An interactive facial-expression lab built around my own residual CNN, trained from scratch on FERPlus crowd annotations. Analyze portraits or opt-in webcam frames, inspect seven-class scores and export observations. A duplicate-audited pipeline achieved 83.6% on eligible held-out FERPlus images (macro F1: 0.701), with per-class weaknesses published. The CPU ONNX export is verified against Keras: identical top classes on all 16 parity images, max absolute error 2.15e-6.",
+    technologies: [
+      "TensorFlow",
+      "ONNX Runtime",
+      "FastAPI",
+      "OpenCV",
+      "FERPlus",
+    ],
+    github: "https://github.com/nilaysrivastava/OpenCV-EmotionRecognition",
+    demo: "https://expression-atlas-nilay.onrender.com",
   },
   {
     title: "FinAssist AI",
@@ -55,7 +81,6 @@ const projects = [
     github: "https://github.com/nilaysrivastava/SBCL-SN",
     demo: "https://github.com/nilaysrivastava/SBCL-SN",
   },
-
   {
     title: "MentalHealthAid-Autism",
     image: mha,
@@ -71,57 +96,20 @@ const projects = [
     github: "https://github.com/nilaysrivastava/MentalHealthAid-Autism",
     demo: "https://github.com/nilaysrivastava/MentalHealthAid-Autism",
   },
-
   {
-    title: "Expression Atlas",
-    image: er,
-    accent: "from-blue-300 via-blue-300 to-stone-200",
-    metric: "83.6% · FERPlus test",
+    title: "InstaKart",
+    image: ik,
+    accent: "from-blue-300 via-sky-200 to-stone-200",
+
+    metric: "Situation-to-cart planning",
     imageAlt:
-      "Expression Atlas detecting a face and displaying all seven expression scores in its live experiment console",
+      "InstaKart comparing Fastest, Best Value and Most Complete carts for a shopping situation",
     description:
-      "An interactive facial-expression lab built around my own residual CNN, trained from scratch on FERPlus crowd annotations. Analyze portraits or opt-in webcam frames, inspect seven-class scores and export observations. A duplicate-audited pipeline achieved 83.6% on eligible held-out FERPlus images (macro F1: 0.701), with per-class weaknesses and original-label results published alongside the benchmark.",
-    technologies: [
-      "TensorFlow",
-      "ONNX Runtime",
-      "FastAPI",
-      "OpenCV",
-      "FERPlus",
-    ],
-    github: "https://github.com/nilaysrivastava/OpenCV-EmotionRecognition",
-    demo: "https://expression-atlas-nilay.onrender.com",
+      "A situation-aware shopping platform that turns everyday needs into inventory-backed carts. Compare Fastest, Best Value and Most Complete options, then save a cart, place a prototype order and track it. Groq-assisted planning includes a built-in fallback; Supabase powers accounts, private shopping data and role-protected inventory administration.",
+    technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Groq"],
+    github: "https://github.com/nilaysrivastava/InstaKart",
+    demo: "https://instakart-nilay.onrender.com",
   },
-
-  {
-    title: "Voib",
-    image: voib,
-    accent: "from-sky-200 via-blue-300 to-sky-100",
-    metric: "Independent listening room",
-    imageAlt:
-      "Voib's editorial record collection with original instrumentals and a persistent bottom audio player",
-    description:
-      "An independent listening room with a paper-and-brass visual identity. Ten original instrumentals play directly through a persistent audio player, while 32 official YouTube recordings are organized by genre, artist and composer. Includes saved records, licensed audio uploads, secure accounts, scoped demo administration and Stripe test-mode subscriptions.",
-    technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Stripe"],
-    github: "https://github.com/nilaysrivastava/Nextjs-voib",
-    demo: "https://voib-nilay.onrender.com",
-  },
-
-  {
-    title: "FoodE",
-    image: foode,
-    accent: "from-blue-300 via-blue-300 to-stone-200",
-
-    metric: "Full Stack",
-
-    description:
-      "Food ordering platform with authentication, menu management, cart workflows, and backend services designed for a seamless ordering experience.",
-
-    technologies: ["React", "Node.js", "MongoDB", "Express"],
-
-    github: "https://github.com/nilaysrivastava/FoodE",
-    demo: "https://github.com/nilaysrivastava/FoodE",
-  },
-
   {
     title: "Face-Deduplication",
     image: fd,
@@ -138,15 +126,47 @@ const projects = [
       "https://github.com/nilaysrivastava/face-deduplication-TVScreditEPIC7.0",
     demo: "https://github.com/nilaysrivastava/face-deduplication-TVScreditEPIC7.0",
   },
+  {
+    title: "Voib",
+    image: voib,
+    accent: "from-sky-200 via-blue-300 to-sky-100",
+    metric: "Independent listening room",
+    imageAlt:
+      "Voib's editorial record collection with original instrumentals and a persistent bottom audio player",
+    description:
+      "An independent listening room with a paper-and-brass visual identity. Ten original instrumentals play directly through a persistent audio player, while 32 official YouTube recordings are organized by genre, artist and composer. Includes saved records, licensed audio uploads, secure accounts, scoped demo administration and Stripe test-mode subscriptions.",
+    technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Stripe"],
+    github: "https://github.com/nilaysrivastava/Nextjs-voib",
+    demo: "https://voib-nilay.onrender.com",
+  },
+  {
+    title: "FoodE",
+    image: foode,
+    accent: "from-blue-300 via-blue-300 to-stone-200",
+
+    metric: "Full Stack",
+
+    description:
+      "Food ordering platform with authentication, menu management, cart workflows, and backend services designed for a seamless ordering experience.",
+
+    technologies: ["React", "Node.js", "MongoDB", "Express"],
+
+    github: "https://github.com/nilaysrivastava/FoodE",
+    demo: "https://github.com/nilaysrivastava/FoodE",
+  },
 ];
 
+
 const projectMicroStatus = [
-  "status: shipped",
+  "reward: grounded in state",
+  "parity: verified",
+  "tools: guarded",
   "edge cases: acknowledged",
   "iteration: ongoing",
+  "status: shipped",
   "details: intentional",
-  "complexity: contained",
   "status: operational",
+  "complexity: contained",
 ];
 
 const Projects = () => {
@@ -233,20 +253,17 @@ const Projects = () => {
               lg:ml-auto
             "
           >
-            Building impactful systems across
+            From
             <span className="font-semibold text-blue-300">
               {" "}
-              Machine Learning
-            </span>
-            ,<span className="font-semibold text-sky-100"> Graph Learning</span>
-            ,
-            <span className="font-semibold text-sky-200"> Computer Vision</span>
-            , and
-            <span className="font-semibold text-sky-100">
-              {" "}
-              Software Engineering
-            </span>
-            .
+              RL environments and verifiers
+            </span>{" "}
+            to
+            <span className="font-semibold text-sky-100"> tool-calling agents</span>
+            ,<span className="font-semibold text-sky-200"> graph learning</span>{" "}
+            and
+            <span className="font-semibold text-sky-100"> computer vision</span>
+            : every project ships with the evidence to check it.
           </p>
         </motion.div>
 

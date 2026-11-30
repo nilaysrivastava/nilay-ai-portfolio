@@ -5,20 +5,23 @@ import { socials } from "../../data/socials";
 import RotatingMicrocopy from "../ui/RotatingMicrocopy";
 
 const highlights = [
-  "600+ DSA Problems",
-  "SDE Summer Intern @ TVS Credit",
-  "Flipkart GRID 7.0 Semi-Finalist",
+  "Built LedgerGym · Gymnasium RL Environment",
+  "Verifier Audit: 1,000/1,000 Invalid States Rejected",
+  "GPT-OSS 20B & 120B Agent Trials · 158 Tool Calls Replayed",
+  "SDE Intern · AI Team @ TVS Credit",
+  "2× Merged PRs · Kornia (PyTorch)",
+  "97.33% F1 · Signed-Graph GNN Research",
   "2nd Runner-up TVS Credit EPIC 7.0",
-  "2× Kornia Contributor",
+  "Flipkart GRID 7.0 Semi-Finalist",
+  "LeetCode Knight · 600+ DSA Problems",
   "ABV-IIITM Gwalior",
-  "Semi-Finalist TenzorX 2026 National AI Hackathon",
 ];
 
 const availabilityMessages = [
-  "available for opportunities",
-  "open to collaboration",
-  "building with intent",
-  "systems nominal",
+  "building RL environments",
+  "reward: grounded in state",
+  "verifier: 10 checks passing",
+  "open to RL gym work",
 ];
 
 const Hero = () => {
@@ -106,7 +109,7 @@ const Hero = () => {
               text-white/55
             "
           >
-            Software Engineer · AI/ML Developer · Open Source Contributor
+            AI/ML Engineer · RL Environments · Agent Evaluation
           </h2>
 
           <div
@@ -214,24 +217,25 @@ const Hero = () => {
                 sm:leading-8
               "
             >
-              Final-year student at ABV-IIITM Gwalior with interests in software
-              engineering, machine learning, and open-source development. I've
-              worked on
+              AI/ML engineer at ABV-IIITM Gwalior who builds
               <span className="font-semibold text-blue-300">
                 {" "}
-                Graph Learning
+                RL environments
               </span>
-              ,<span className="font-semibold text-sky-100"> NLP</span>,
-              <span className="font-semibold text-sky-200">
-                {" "}
-                Computer Vision
-              </span>
-              , and
+              ,
               <span className="font-semibold text-sky-100">
                 {" "}
-                Full-Stack Applications{" "}
-              </span>
-              through internships, research projects, and hackathons.
+                reward verifiers
+              </span>{" "}
+              and
+              <span className="font-semibold text-sky-200">
+                {" "}
+                agent evaluation harnesses
+              </span>{" "}
+              that score what an agent actually changed, not what it claims.
+              Backed by deep-learning work across graph learning, computer
+              vision and production NLP at TVS Credit&apos;s AI team, plus merged
+              PyTorch-ecosystem contributions to Kornia.
             </p>
 
             <div
@@ -244,8 +248,8 @@ const Hero = () => {
               "
             >
               <motion.a
-                href="#projects"
-                data-cursor-hint="view selected work"
+                href="#rlgym"
+                data-cursor-hint="view RL gym work"
                 whileHover={{ y: -3 }}
                 whileTap={{ y: 0 }}
                 className="
@@ -283,7 +287,7 @@ const Hero = () => {
                     group-hover:bg-sky-200
                   "
                 />
-                View Projects
+                View RL Work
               </motion.a>
 
               <motion.button
