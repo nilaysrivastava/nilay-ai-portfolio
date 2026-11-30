@@ -20,18 +20,29 @@ const Contact = () => {
     setStatus("");
 
     const formData = new FormData(e.target);
+    const endpoint = import.meta.env.VITE_FORMSPREE_ENDPOINT;
+
+    if (!endpoint) {
+      const subject = formData.get("subject") || "Portfolio enquiry";
+      const body = `${formData.get("message") || ""}\n\n— ${
+        formData.get("name") || ""
+      } (${formData.get("email") || ""})`;
+      window.location.href = `mailto:nilay2103@gmail.com?subject=${encodeURIComponent(
+        subject
+      )}&body=${encodeURIComponent(body)}`;
+      setStatus("mailto");
+      setIsSubmitting(false);
+      return;
+    }
 
     try {
-      const response = await fetch(import.meta.env.VITE_FORMSPREE_ENDPOINT, {
+      const response = await fetch(endpoint, {
         method: "POST",
         body: formData,
         headers: {
           Accept: "application/json",
         },
       });
-
-      console.log(import.meta.env);
-      console.log(import.meta.env.VITE_FORMSPREE_ENDPOINT);
 
       if (response.ok) {
         setStatus("success");
@@ -462,6 +473,12 @@ const Contact = () => {
                 >
                   {status === "success" && (
                     <p className="text-sky-100">Message sent successfully!</p>
+                  )}
+
+                  {status === "mailto" && (
+                    <p className="text-sky-100">
+                      Opening your email app with this message…
+                    </p>
                   )}
 
                   {status === "error" && (
