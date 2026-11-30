@@ -1,0 +1,181 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\ifdefined\pdfglyphtounicode
+\input{glyphtounicode}
+\fi
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\setlength{\footskip}{12pt}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\vspace{-4pt}\raggedright\large\bfseries}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\ifdefined\pdfgentounicode\pdfgentounicode=1\fi
+
+\setlist[itemize]{itemsep=1pt, topsep=2pt, leftmargin=*}
+
+% Commands
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{1pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+    \end{tabular*}\vspace{1pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{2pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2pt}}
+
+\begin{document}
+
+%-----------HEADER-----------
+\begin{center}
+    {\Huge \scshape Nilay Srivastava} \\[2pt]
+
+    \small
+    +91 6391058103 \hspace{4pt}\textbar\hspace{4pt}
+    \textcolor{OliveGreen}{\href{mailto:nilay2103@gmail.com}{nilay2103@gmail.com}} \hspace{4pt}\textbar\hspace{4pt}
+    \textcolor{OliveGreen}{\href{https://linkedin.com/in/nilaysrivastava2103}{linkedin.com/in/nilaysrivastava2103}} \\[2pt]
+
+    \textcolor{OliveGreen}{\href{https://github.com/nilaysrivastava}{github.com/nilaysrivastava}}
+    \hspace{4pt}\textbar\hspace{4pt}
+    \textcolor{OliveGreen}{\href{https://leetcode.com/u/nilaysrivastava}{leetcode.com/u/nilaysrivastava}}
+    \hspace{4pt}\textbar\hspace{4pt}
+    \textcolor{OliveGreen}{\href{https://nilay-srivastava-ai.vercel.app}{nilay-srivastava-ai.vercel.app}}
+\end{center}
+
+%-----------EDUCATION-----------
+\vspace{-14pt}
+\section{Education}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {\parbox[t]{0.75\textwidth}{Atal Bihari Vajpayee Indian Institute of Information Technology \\ and Management, Gwalior}}{Nov 2022 -- Jun 2027}
+      {Integrated B.Tech + M.Tech in Information Technology \textbf{(8.26 CGPA)}}{Madhya Pradesh, India}
+      \vspace{-10pt}
+    \resumeSubheading
+      {Shri Raghukul Vidyapeeth}{Apr 2021 -- May 2022}
+      {CBSE - Class XII \textbf{(96\%)}}{Uttar Pradesh, India}
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+%-----------TECHNICAL SKILLS-----------
+\vspace{-16pt}
+\section{Technical Skills}
+\vspace{-5pt}
+\small{
+\textbf{Languages:} Python, C/C++, SQL, Go/Golang, TypeScript, JavaScript \\
+\textbf{ML \& Research:} Reinforcement Learning, RL Environments, Reward Design, Agent Evaluation, Deep Learning, GNNs, NLP \\
+\textbf{Frameworks \& Data:} PyTorch, Gymnasium, DGL, TensorFlow/Keras, Scikit-learn, NumPy, Pandas, OpenCV, SQLite \\
+\textbf{ML Systems \& GenAI:} LLMs, Tool Calling, Verifiers, Trajectory Evaluation, Reward-Hacking Tests, RAG, Guardrails \\
+\textbf{Engineering \& Cloud:} FastAPI, REST APIs, PostgreSQL, AWS, Docker, Git, GitHub Actions CI, pytest, Testing \\
+\textbf{Mathematics:} Linear Algebra, Probability \& Statistics, Multivariable Calculus, Optimization Theory \\
+\textbf{Relevant Coursework:} Reinforcement Learning, Machine Learning, Deep Learning, Data Structures \& Algorithms
+}
+
+%-----------EXPERIENCE-----------
+\vspace{-14pt}
+\section{Experience}
+\vspace{-4pt}
+\resumeSubHeadingListStart
+
+\resumeSubheading     {Software Development Engineer Intern}{May 2026 -- July 2026}     {\textcolor{OliveGreen}{\href{https://www.tvscredit.com/}{TVS Credit Services}}}{On-site - Chennai}     
+\begin{itemize}[leftmargin=*, itemsep=0.5pt, topsep=1pt]     \vspace{-4pt}     
+\resumeItem{Contributed \textbf{Python/FastAPI NLP/OCR pipelines} to team-owned systems handling \textbf{25,000+ daily records}; OpenCV/Tesseract preprocessing, field extraction, and validation improved extraction accuracy by \textbf{40\%}.} 
+\vspace{-4pt}
+\resumeItem{Contributed to a \textbf{tool-calling GenAI assistant}: hybrid BM25/embedding retrieval, reranking, and agent actions (payment lookup, ticketing, escalation) gated by human approval; supported \textbf{30\% less manual effort}.} \vspace{-4pt}     
+\resumeItem{Implemented \textbf{verification/fallback logic, prompt-injection guards, PII checks, RBAC, and audit logs} for agent outputs; testing, profiling, and RCA improved reliability by \textbf{15\%}.}     
+\end{itemize}
+
+\vspace{-6pt}
+\resumeSubheading
+    {Full Stack Developer Intern}{July 2024 -- Oct 2024}
+    {\textcolor{OliveGreen}{\href{https://www.dmdsolutions.co.in/}{DMD Solutions}}}{Remote - Lucknow}
+    \begin{itemize}[leftmargin=*, itemsep=0.5pt, topsep=1pt]
+    \vspace{-4pt}
+    \resumeItem{Developed \textbf{React/Next.js and Node/Express REST APIs} with PostgreSQL, authentication, and integrations; query/API tuning served \textbf{1,000+ daily requests} with \textbf{35\% faster responses}.} \vspace{-4pt}
+
+    \resumeItem{Collaborated on \textbf{AWS deployment, Git code reviews, testing, CI/CD, and integration debugging}; maintenance and performance tuning sustained \textbf{99.9\% uptime} under concurrent usage.}
+    \end{itemize}
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\vspace{-14pt}
+\section{Research \& Projects}
+\resumeSubHeadingListStart
+\vspace{-2pt}
+\resumeProjectHeading
+    {\textcolor{OliveGreen}{\href{https://github.com/nilaysrivastava/LedgerGym}{LedgerGym: RL Environment \& Verifier for Tool Agents}}}{Nov 2026}
+    \resumeItemListStart
+    \vspace{-4pt}
+        \resumeItem{Built a \textbf{Gymnasium-compatible RL environment} where tool-calling LLM agents reconcile refunds on a SQLite ledger under seeded \textbf{competing writes, lost acks, stale reads, delayed settlement, and prompt injection}.}
+        \vspace{-4pt}
+        \resumeItem{Designed a \textbf{final-state reward and verifier} (+1 only if all 10 ledger checks pass, $-$1 on failure, $-$0.01 per call); audit rejected \textbf{1,000/1,000 invalid states} and accepted \textbf{180/180 valid} ones, where a totals-only grader passed \textbf{540}.}
+        \vspace{-4pt}
+        \resumeItem{Evaluated \textbf{GPT-OSS 20B/120B} via native tool calling under a pre-committed protocol; caught a stale-amount over-refund the API accepted, and scored 120B's \textbf{6/6 correct final states} apart from its \textbf{2/6 explicit completions}.}
+        \vspace{-4pt}
+        \resumeItem{Kept every result reproducible: \textbf{50 tests}, exact offline replay of all \textbf{158 model tool calls}, provider outages separated from agent errors, and \textbf{4,200 scripted rollouts} regenerated byte-identically in CI.}
+    \resumeItemListEnd
+
+\vspace{-8pt} 
+\resumeProjectHeading      
+{\textcolor{OliveGreen}{\href{https://github.com/nilaysrivastava/SBCL-SN}{Structural Balance Contrastive Learning Framework}}}{May 2025 -- Aug 2025}     
+\resumeItemListStart     
+\vspace{-4pt}         
+\resumeItem{Contributed to a team \textbf{Python/PyTorch/DGL framework} for signed-network learning, with separate positive/negative GAT channels, structural-balance augmentations, and inter-/intra-view contrastive objectives.}         \vspace{-4pt}
+\resumeItem{Evaluated link-sign classification on \textbf{5,881 nodes and 35,592 edges}; reported \textbf{97.33\% Binary F1 / 94.93\% Micro F1} and compared augmentation strategies through ablations.}         \vspace{-4pt}
+\resumeItem{Ran repeatable training/evaluation runs with robustness tests removing \textbf{20\%, 40\%, and 60\%} of training edges.}    
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------
+\vspace{-16pt}
+\section{Achievements}
+\vspace{-4pt}
+\resumeItemListStart
+
+    \resumeItem{\textbf{Open Source (Kornia): 2 merged PRs} in a \textbf{PyTorch computer-vision library}: affine-transform broadcasting fix (\#3388) and RandomAffine extension (\#3391), with tensor-shape tracing, regression tests, and maintainer feedback.} \vspace{-4pt}
+
+    \resumeItem{\textbf{Hackathons: 2nd Runner-up} TVS Credit E.P.I.C 7.0; \textbf{Semi-Finalist} Flipkart Grid 7.0; \textbf{Top 300} Amazon HackOn 6.0; \textbf{Top 150} TenzorX AI Hackathon.} \vspace{-4pt}
+
+    \resumeItem{\textbf{LeetCode Knight (1868)}; \textbf{600+ DSA problems}; \textbf{98.83 percentile} JEE Mains. IEEE Technical Lead: \textbf{10-member team}, platforms for \textbf{500+ users}.}
+
+\resumeItemListEnd
+
+\end{document}

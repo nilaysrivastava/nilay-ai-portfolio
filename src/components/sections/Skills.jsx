@@ -37,7 +37,6 @@ const skillCategories = [
       "NLP",
       "Computer Vision",
       "LLMs & RAG",
-      "LangChain / LangGraph",
       "ONNX Runtime",
       "DGL",
       "OpenCV",

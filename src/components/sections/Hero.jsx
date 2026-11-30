@@ -8,7 +8,7 @@ const highlights = [
   "Built LedgerGym · Gymnasium RL Environment",
   "Verifier Audit: 1,000/1,000 Invalid States Rejected",
   "GPT-OSS 20B & 120B Agent Trials · 158 Tool Calls Replayed",
-  "SDE Intern · AI Team @ TVS Credit",
+  "SDE Intern @ TVS Credit",
   "2× Merged PRs · Kornia (PyTorch)",
   "97.33% F1 · Signed-Graph GNN Research",
   "2nd Runner-up TVS Credit EPIC 7.0",
@@ -234,7 +234,7 @@ const Hero = () => {
               </span>{" "}
               that score what an agent actually changed, not what it claims.
               Backed by deep-learning work across graph learning, computer
-              vision and production NLP at TVS Credit&apos;s AI team, plus merged
+              vision and production NLP and GenAI at TVS Credit, plus merged
               PyTorch-ecosystem contributions to Kornia.
             </p>
 

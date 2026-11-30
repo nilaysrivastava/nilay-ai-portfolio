@@ -4,35 +4,33 @@ import { FaBriefcase } from "react-icons/fa";
 const experiences = [
   {
     company: "TVS Credit Services",
-    role: "SDE Intern · AI Team",
+    role: "Software Development Engineer Intern",
     duration: "May 2026 – July 2026",
     location: "Chennai, India",
 
     metrics: [
-      "+12% AUC-ROC",
-      "25K+ Documents/Day",
-      "40% Faster Pipelines",
+      "25K+ Records/Day",
+      "+40% Extraction Accuracy",
       "30% Less Manual Effort",
+      "+15% Reliability",
     ],
 
     description:
-      "Worked in the AI division on production ML for credit risk: NLP/OCR feature-extraction pipelines over 25,000+ daily financial documents, feature engineering and gradient-boosting / neural-network risk models (+12% AUC-ROC), and model deployment with A/B-tested evaluation. Also prototyped GenAI support agents with RAG, multi-step tool calls, a guard model and human-approval routing for sensitive actions.",
+      "Contributed to team-owned production AI workstreams: Python/FastAPI NLP and OCR pipelines (OpenCV/Tesseract preprocessing, field extraction, validation) over 25,000+ daily records, and a tool-calling GenAI assistant with hybrid BM25/embedding retrieval, reranking, cited answers and human approval for sensitive actions. Built verification/fallback logic, prompt-injection guards, PII checks, RBAC and audit logs around agent outputs.",
 
     technologies: [
-      "Next.js",
-      "Node.js",
       "Python",
+      "FastAPI",
+      "React",
       "NLP",
       "OCR",
-      "Machine Learning",
-      "Neural Networks",
-      "Big Data",
-      "A/B Testing",
-      "GenAI",
+      "OpenCV",
+      "Tesseract",
+      "PostgreSQL",
       "LLMs",
-      "Production ML Systems",
-      "LangChain",
-      "LangGraph",
+      "RAG",
+      "Tool Calling",
+      "Guardrails",
       "Azure",
     ],
   },
