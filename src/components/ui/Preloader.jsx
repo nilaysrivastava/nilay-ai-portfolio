@@ -2,10 +2,10 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
 
 const statusMessages = [
+  "INITIALIZING INTERFACE",
   "SEEDING ENVIRONMENT",
-  "LOADING FIXTURES",
-  "INJECTING FAULTS",
-  "VERIFYING FINAL STATE",
+  "INDEXING PROJECTS",
+  "CHECKING THE EDGES",
   "READY",
 ];
 

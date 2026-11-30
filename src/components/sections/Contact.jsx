@@ -3,10 +3,10 @@ import { motion } from "framer-motion";
 import { socials } from "../../data/socials";
 
 const interests = [
+  "Machine Learning",
   "RL Environments",
   "Agent Evaluation",
-  "Reward & Verifier Design",
-  "Machine Learning",
+  "Software Engineering",
 ];
 
 const Contact = () => {
@@ -139,8 +139,8 @@ const Contact = () => {
               lg:ml-auto
             "
           >
-            Building an RL gym, an agent benchmark or a reward model that needs
-            to be hard to game? I&apos;d love to help.
+            Have an RL environment, an ML system or a research idea in mind?
+            I&apos;d love to hear about it.
           </p>
         </motion.div>
 

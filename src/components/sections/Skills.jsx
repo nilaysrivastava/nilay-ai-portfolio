@@ -4,23 +4,20 @@ import { FaBrain, FaCode, FaCloud, FaDatabase, FaRobot } from "react-icons/fa";
 
 const skillCategories = [
   {
-    title: "RL Environments & Agent Evaluation",
+    title: "Reinforcement Learning & Evaluation",
     icon: FaRobot,
 
     skills: [
       "Reinforcement Learning",
       "Gymnasium",
-      "Custom RL Environments",
-      "Reward Design & Shaping",
-      "Final-State Verifiers",
-      "Fault Injection",
+      "Environment Design",
+      "Reward Design",
+      "Verifiers & Graders",
       "Tool-Calling Agents",
-      "Trajectory / Rollout Evaluation",
-      "Deterministic Replay",
-      "Reward-Hacking & Red-Team Tests",
-      "Model Evaluation Harnesses",
+      "Trajectory Evaluation",
+      "Reward-Hacking Tests",
       "LLM Evaluation",
-      "Automated Grading Pipelines",
+      "Reproducible Experiments",
     ],
   },
 
@@ -203,10 +200,10 @@ const Skills = () => {
               lg:ml-auto
             "
           >
-            The toolkit behind my RL environments and ML systems: designing
-            environments and rewards, verifying agent behaviour, training and
-            evaluating deep-learning models, and shipping it all with tested,
-            reproducible engineering.
+            What I reach for across internships, research and open source:
+            machine learning and evaluation on one side, dependable software
+            and infrastructure on the other. Good environments and good models
+            both need the two.
           </p>
         </motion.div>
 

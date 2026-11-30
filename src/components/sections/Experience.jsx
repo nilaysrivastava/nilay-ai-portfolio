@@ -140,8 +140,8 @@ const Experience = () => {
               lg:ml-auto
             "
           >
-            Production machine learning, GenAI agents and model evaluation in
-            industry, built on solid cloud and software engineering.
+            Production AI, tool-calling assistants and the cloud systems
+            around them, shipped with teams that depended on them.
           </p>
         </motion.div>
 

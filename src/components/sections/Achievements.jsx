@@ -6,17 +6,9 @@ import {
   FaAward,
   FaUsersCog,
   FaLaptopCode,
-  FaShieldAlt,
 } from "react-icons/fa";
 
 const achievements = [
-  {
-    icon: FaShieldAlt,
-    value: "1,000 / 1,000",
-    title: "LedgerGym Verifier Audit",
-    description:
-      "Designed a final-state RL verifier that rejected every one of 1,000 adversarial invalid states and accepted all 180 valid ones, including alternate solution strategies a scripted grader would wrongly fail.",
-  },
 
   {
     icon: FaTrophy,
@@ -61,10 +53,9 @@ const achievements = [
 ];
 
 const focusAreas = [
-  "RL Environments",
-  "Reward Verification",
-  "Agent Evaluation",
-  "Deep Learning",
+  "AI Research",
+  "Machine Learning",
+  "Software Engineering",
   "Open Source",
   "Hackathons",
   "Leadership",
@@ -156,7 +147,7 @@ const Achievements = () => {
               lg:ml-auto
             "
           >
-            RL verification, open source, national hackathons and competitive programming.
+            Open source, national hackathons, competitive programming and leadership.
           </p>
         </motion.div>
       </div>

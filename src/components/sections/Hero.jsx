@@ -5,12 +5,11 @@ import { socials } from "../../data/socials";
 import RotatingMicrocopy from "../ui/RotatingMicrocopy";
 
 const highlights = [
-  "Built LedgerGym · Gymnasium RL Environment",
-  "Verifier Audit: 1,000/1,000 Invalid States Rejected",
-  "GPT-OSS 20B & 120B Agent Trials · 158 Tool Calls Replayed",
   "SDE Intern @ TVS Credit",
+  "Gymnasium RL Environments · Reward Verifiers",
   "2× Merged PRs · Kornia (PyTorch)",
   "97.33% F1 · Signed-Graph GNN Research",
+  "Tool-Calling Agent Evaluation",
   "2nd Runner-up TVS Credit EPIC 7.0",
   "Flipkart GRID 7.0 Semi-Finalist",
   "LeetCode Knight · 600+ DSA Problems",
@@ -18,10 +17,10 @@ const highlights = [
 ];
 
 const availabilityMessages = [
-  "building RL environments",
-  "reward: grounded in state",
-  "verifier: 10 checks passing",
-  "open to RL gym work",
+  "open to RL environment work",
+  "building with intent",
+  "checking the edges",
+  "available for opportunities",
 ];
 
 const Hero = () => {
@@ -109,7 +108,7 @@ const Hero = () => {
               text-white/55
             "
           >
-            AI/ML Engineer · RL Environments · Agent Evaluation
+            AI/ML Engineer · Software Engineer · RL Environments
           </h2>
 
           <div
@@ -217,25 +216,24 @@ const Hero = () => {
                 sm:leading-8
               "
             >
-              AI/ML engineer at ABV-IIITM Gwalior who builds
+              Final-year engineer at ABV-IIITM Gwalior working where
               <span className="font-semibold text-blue-300">
                 {" "}
-                RL environments
-              </span>
-              ,
+                machine learning
+              </span>{" "}
+              meets
               <span className="font-semibold text-sky-100">
                 {" "}
-                reward verifiers
-              </span>{" "}
-              and
+                real software
+              </span>
+              . I build the systems agents act in and the checks that decide
+              whether they actually succeeded: from
               <span className="font-semibold text-sky-200">
                 {" "}
-                agent evaluation harnesses
+                RL environments and verifiers
               </span>{" "}
-              that score what an agent actually changed, not what it claims.
-              Backed by deep-learning work across graph learning, computer
-              vision and production NLP and GenAI at TVS Credit, plus merged
-              PyTorch-ecosystem contributions to Kornia.
+              to production GenAI at TVS Credit, graph-learning research and
+              merged PyTorch contributions to Kornia.
             </p>
 
             <div
@@ -248,8 +246,8 @@ const Hero = () => {
               "
             >
               <motion.a
-                href="#rlgym"
-                data-cursor-hint="view RL gym work"
+                href="#projects"
+                data-cursor-hint="view selected work"
                 whileHover={{ y: -3 }}
                 whileTap={{ y: 0 }}
                 className="
@@ -287,7 +285,7 @@ const Hero = () => {
                     group-hover:bg-sky-200
                   "
                 />
-                View RL Work
+                View Projects
               </motion.a>
 
               <motion.button

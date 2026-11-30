@@ -20,7 +20,12 @@ const projects = [
     imageAlt:
       "LedgerGym landing page showing a ledger cube, a lost response and a verifier card confirming the effect",
     description:
-      "A Gymnasium-compatible RL environment and evaluation workbench for stateful tool agents. Agents reconcile refunds under competing writes, lost acknowledgements, stale reads and delayed settlement on an ephemeral SQLite ledger. Reward comes from ten final-state checks, not the agent's claim: the verifier rejected 1,000/1,000 adversarial invalid states and accepted 180/180 valid ones, where a totals-only grader would have passed 540 bad states. Real GPT-OSS 20B/120B trials via native tool calling exposed a stale-amount over-refund that the API accepted; every trace replays exactly.",
+      "A Gymnasium-compatible RL environment for tool-using agents. The agent reconciles refunds on a small SQLite ledger while the environment injects the faults real systems have: competing writes, lost acknowledgements, stale reads and delayed settlement. Reward comes from ten checks on the final state rather than the agent's own report, so a confident but wrong finish still scores -1.",
+    highlights: [
+      "Verifier rejected 1,000/1,000 invalid states and accepted 180/180 valid ones; a totals-only grader would have passed 540 bad states",
+      "GPT-OSS 20B and 120B trials over native tool calling surfaced a stale-amount over-refund the API accepted",
+      "50 tests, exact replay of 158 recorded tool calls, and 4,200 scripted rollouts regenerated in CI",
+    ],
     technologies: [
       "Gymnasium",
       "Python",
@@ -256,14 +261,15 @@ const Projects = () => {
             From
             <span className="font-semibold text-blue-300">
               {" "}
-              RL environments and verifiers
+              RL environments
             </span>{" "}
-            to
-            <span className="font-semibold text-sky-100"> tool-calling agents</span>
-            ,<span className="font-semibold text-sky-200"> graph learning</span>{" "}
             and
-            <span className="font-semibold text-sky-100"> computer vision</span>
-            : every project ships with the evidence to check it.
+            <span className="font-semibold text-sky-100"> GenAI assistants</span>{" "}
+            to
+            <span className="font-semibold text-sky-200"> graph learning</span>{" "}
+            and
+            <span className="font-semibold text-sky-100"> full-stack products</span>
+            . Each one is built to be run, tested and checked.
           </p>
         </motion.div>
 
@@ -445,6 +451,41 @@ const Projects = () => {
                   >
                     {project.description}
                   </p>
+
+                  {project.highlights && (
+                    <ul
+                      className="
+                        mt-5
+                        max-w-2xl
+                        space-y-2
+                      "
+                    >
+                      {project.highlights.map((item) => (
+                        <li
+                          key={item}
+                          className="
+                            flex
+                            gap-3
+                            text-[13px]
+                            leading-6
+                            text-slate-400
+                          "
+                        >
+                          <span
+                            className="
+                              mt-[10px]
+                              h-1
+                              w-1
+                              shrink-0
+                              rotate-45
+                              bg-blue-300/70
+                            "
+                          />
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
 
                   <div
                     className="

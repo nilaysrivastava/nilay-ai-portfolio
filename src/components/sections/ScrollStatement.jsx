@@ -1,21 +1,21 @@
 import { useState } from "react";
 
 const firstRow = [
+  "AI/ML ENGINEER",
   "RL ENVIRONMENTS",
-  "REWARD DESIGN",
-  "VERIFIERS",
+  "SOFTWARE ENGINEER",
   "AGENT EVALUATION",
-  "TRAJECTORY REPLAY",
-  "REWARD-HACKING TESTS",
+  "OPEN SOURCE CONTRIBUTOR",
+  "REWARD DESIGN",
 ];
 
 const secondRow = [
-  "AI/ML ENGINEER",
   "DEEP LEARNING",
   "TOOL-CALLING AGENTS",
-  "GRAPH NEURAL NETWORKS",
+  "GRAPH LEARNING",
   "COMPUTER VISION",
-  "PYTORCH",
+  "FULL STACK SYSTEMS",
+  "RESEARCH",
 ];
 
 const StatementRow = ({ items, reverse, duration }) => {

@@ -4,7 +4,6 @@ import { FaBars, FaTimes } from "react-icons/fa";
 
 const links = [
   { name: "Home", id: "home" },
-  { name: "RL Gym", id: "rlgym" },
   // { name: "About", id: "about" },
   { name: "Skills", id: "skills" },
   { name: "Experience", id: "experience" },
